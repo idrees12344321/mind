@@ -1,0 +1,1 @@
+Set data/site-config.json siteUrl to your final public website URL, then run python3 build_seo.py to generate sitemap.xml and robots.txt.

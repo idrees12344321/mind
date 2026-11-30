@@ -1,0 +1,209 @@
+{
+  "description": "Numbered image placeholders and their intended visual subjects. Replace the JPG files later without changing paths.",
+  "images": [
+    {
+      "id": 1,
+      "src": "images/1.jpg",
+      "alt": "An open book beside a notebook and a person pausing to reflect before beginning a learning journey.",
+      "caption": "Image placeholder: An open book and notebook representing the start of a journey into reflective thinking."
+    },
+    {
+      "id": 2,
+      "src": "images/2.jpg",
+      "alt": "A reader's desk with a book, notes and a simple step-by-step reading plan.",
+      "caption": "Image placeholder: A simple reading plan showing how to pause, question, practise and reflect."
+    },
+    {
+      "id": 3,
+      "src": "images/3.jpg",
+      "alt": "A person sitting quietly and examining their thoughts, with subtle visual layers suggesting self-reflection.",
+      "caption": "Image placeholder: A person observing their own thinking, representing metacognition."
+    },
+    {
+      "id": 4,
+      "src": "images/4.jpg",
+      "alt": "A person looking at a thought written in a notebook and asking what evidence supports it.",
+      "caption": "Image placeholder: Examining a thought instead of accepting the first conclusion."
+    },
+    {
+      "id": 5,
+      "src": "images/5.jpg",
+      "alt": "A simple visual sequence showing an initial thought, a pause and a more considered response.",
+      "caption": "Image placeholder: The pause between an automatic thought and a deliberate response."
+    },
+    {
+      "id": 6,
+      "src": "images/6.jpg",
+      "alt": "A journal with reflective questions about a recent decision and the emotions involved.",
+      "caption": "Image placeholder: A reflection journal used to examine decisions, assumptions and emotions."
+    },
+    {
+      "id": 7,
+      "src": "images/7.jpg",
+      "alt": "A busy everyday street scene with several details that can be observed without immediately judging them.",
+      "caption": "Image placeholder: An everyday scene illustrating observation before interpretation."
+    },
+    {
+      "id": 8,
+      "src": "images/8.jpg",
+      "alt": "A close view of a person noticing details in a public place while keeping a neutral perspective.",
+      "caption": "Image placeholder: Looking carefully at details without assuming what they mean."
+    },
+    {
+      "id": 9,
+      "src": "images/9.jpg",
+      "alt": "The same ordinary situation shown from two different viewpoints to suggest alternative explanations.",
+      "caption": "Image placeholder: One situation can have more than one possible interpretation."
+    },
+    {
+      "id": 10,
+      "src": "images/10.jpg",
+      "alt": "A person observing the surrounding environment, including weather, movement and context.",
+      "caption": "Image placeholder: The environment provides information that can change how a situation is understood."
+    },
+    {
+      "id": 11,
+      "src": "images/11.jpg",
+      "alt": "A notebook with a claim, evidence notes and questions arranged for careful examination.",
+      "caption": "Image placeholder: Questioning a claim by examining its source, evidence and assumptions."
+    },
+    {
+      "id": 12,
+      "src": "images/12.jpg",
+      "alt": "A road junction with two routes, suggesting a decision that involves time, safety and uncertainty.",
+      "caption": "Image placeholder: A decision involves comparing more than one consequence."
+    },
+    {
+      "id": 13,
+      "src": "images/13.jpg",
+      "alt": "Two route options shown side by side: one shorter but congested, the other longer and clearer.",
+      "caption": "Image placeholder: Comparing a fast route with a safer or more predictable route."
+    },
+    {
+      "id": 14,
+      "src": "images/14.jpg",
+      "alt": "A person pausing before making a decision while visibly considering competing priorities.",
+      "caption": "Image placeholder: Allowing time and emotional distance before an important decision."
+    },
+    {
+      "id": 15,
+      "src": "images/15.jpg",
+      "alt": "A simple risk comparison with possible outcomes, likelihood and practical constraints.",
+      "caption": "Image placeholder: Considering risks, trade-offs and available information before choosing."
+    },
+    {
+      "id": 16,
+      "src": "images/16.jpg",
+      "alt": "A notebook documenting a mistake, what caused it and what can be changed next time.",
+      "caption": "Image placeholder: Turning a mistake into information for future improvement."
+    },
+    {
+      "id": 17,
+      "src": "images/17.jpg",
+      "alt": "Two people discussing an experience and comparing what each learned from it.",
+      "caption": "Image placeholder: Learning from another person's experience while considering different circumstances."
+    },
+    {
+      "id": 18,
+      "src": "images/18.jpg",
+      "alt": "An ordinary room shown as a creative workspace with sketches and several possible design directions.",
+      "caption": "Image placeholder: One environment can inspire many creative possibilities."
+    },
+    {
+      "id": 19,
+      "src": "images/19.jpg",
+      "alt": "A rainy street or window with reflections, light, movement and textures that an artist could observe.",
+      "caption": "Image placeholder: Observation as creative material: details in a rainy environment."
+    },
+    {
+      "id": 20,
+      "src": "images/20.jpg",
+      "alt": "A creative project board combining character sketches, camera studies, lighting notes and pose references.",
+      "caption": "Image placeholder: Combining different techniques and references into one original project."
+    },
+    {
+      "id": 21,
+      "src": "images/21.jpg",
+      "alt": "A creator testing alternative versions of a scene, changing timing, lighting or camera position.",
+      "caption": "Image placeholder: Experimentation helps an idea develop beyond its first version."
+    },
+    {
+      "id": 22,
+      "src": "images/22.jpg",
+      "alt": "An animator reviewing a project while another person points to a specific area for improvement.",
+      "caption": "Image placeholder: Receiving feedback and examining a specific criticism."
+    },
+    {
+      "id": 23,
+      "src": "images/23.jpg",
+      "alt": "Two design examples presented side by side, distinguishing personal preference from functional improvement.",
+      "caption": "Image placeholder: Preference and useful improvement are not always the same."
+    },
+    {
+      "id": 24,
+      "src": "images/24.jpg",
+      "alt": "A small creative team discussing a draft and making revisions together.",
+      "caption": "Image placeholder: Turning feedback into practical improvements."
+    },
+    {
+      "id": 25,
+      "src": "images/25.jpg",
+      "alt": "A person confidently completing a familiar task while still checking important details.",
+      "caption": "Image placeholder: Confidence supported by preparation and continued attention."
+    },
+    {
+      "id": 26,
+      "src": "images/26.jpg",
+      "alt": "A person looking at a map or checklist before entering an unfamiliar situation.",
+      "caption": "Image placeholder: Recognising the limits of experience when circumstances change."
+    },
+    {
+      "id": 27,
+      "src": "images/27.jpg",
+      "alt": "A balance between confidence and humility, represented by a person learning from another perspective.",
+      "caption": "Image placeholder: Confidence without blindness: remaining open to evidence and other knowledge."
+    },
+    {
+      "id": 28,
+      "src": "images/28.jpg",
+      "alt": "A compact decision checklist beside a notebook, with questions about facts, assumptions, risks and next steps.",
+      "caption": "Image placeholder: A practical toolkit for pausing and organising thought."
+    },
+    {
+      "id": 29,
+      "src": "images/29.jpg",
+      "alt": "A vocabulary notebook with useful English words, definitions and example sentences.",
+      "caption": "Image placeholder: Learning precise English vocabulary through meaningful examples."
+    },
+    {
+      "id": 30,
+      "src": "images/30.jpg",
+      "alt": "A clean reference page or glossary notebook containing key thinking terms and short definitions.",
+      "caption": "Image placeholder: A glossary of the central ideas and vocabulary used throughout the book."
+    },
+    {
+      "id": 31,
+      "src": "images/31.jpg",
+      "alt": "A person walking along an open path with a notebook, suggesting continuous learning rather than a final destination.",
+      "caption": "Image placeholder: The journey of learning continues beyond the final page."
+    },
+    {
+      "id": 32,
+      "src": "images/32.jpg",
+      "alt": "A close-up of a creative professional receiving a comment and considering it before responding.",
+      "caption": "Image placeholder: Listening to feedback without treating every criticism as a personal attack."
+    },
+    {
+      "id": 33,
+      "src": "images/33.jpg",
+      "alt": "Two visual designs compared using clear criteria such as readability, purpose and usability.",
+      "caption": "Image placeholder: Separating personal taste from evidence-based evaluation."
+    },
+    {
+      "id": 34,
+      "src": "images/34.jpg",
+      "alt": "A team revising a project after discussion, with an earlier draft and an improved version visible.",
+      "caption": "Image placeholder: Using fair criticism to guide a concrete improvement process."
+    }
+  ]
+}

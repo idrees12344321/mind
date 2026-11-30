@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+
   workflow_dispatch:
 
 permissions:
@@ -15,21 +16,28 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Get the repository files
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
+      # Install Python
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.x"
 
+      # Run the SEO page generator
       - name: Run SEO builder
         run: python build_seo.py
 
+      # Save generated chapter pages to GitHub
       - name: Commit generated pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add chapters/
+
           git diff --cached --quiet || git commit -m "Build SEO chapter pages"
+
           git push

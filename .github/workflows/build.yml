@@ -16,9 +16,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Get the repository files
+      # Get repository files
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       # Install Python
       - name: Set up Python
@@ -26,11 +28,11 @@ jobs:
         with:
           python-version: "3.x"
 
-      # Run the SEO page generator
+      # Run SEO builder
       - name: Run SEO builder
         run: python build_seo.py
 
-      # Save generated chapter pages to GitHub
+      # Commit generated chapter pages
       - name: Commit generated pages
         run: |
           git config user.name "github-actions[bot]"
@@ -38,6 +40,13 @@ jobs:
 
           git add chapters/
 
-          git diff --cached --quiet || git commit -m "Build SEO chapter pages"
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+            exit 0
+          fi
 
-          git push
+          git commit -m "Build SEO chapter pages"
+
+          git pull --rebase origin main
+
+          git push origin HEAD:main
